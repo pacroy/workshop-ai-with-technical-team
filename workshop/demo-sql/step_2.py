@@ -37,7 +37,8 @@ def main():
     print(schema_str)
 
     # Example natural language question
-    question = "List all employees in the Sales department with a salary greater than 55000."
+    # question = "List all employees in the Sales department with a salary greater than 55000."
+    question = "จำนวนพนักงานทั้งหมด"
     print("\nQuestion:", question)
     
     # Send the question to Claude and get the SQL query
