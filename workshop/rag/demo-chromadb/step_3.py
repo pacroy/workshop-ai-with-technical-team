@@ -19,6 +19,14 @@ loader = WebBaseLoader(
 docs = loader.load()
 
 # 2. Split the documents into chunks
+for doc in docs:
+    # remove whitespace between the text
+    # and the text content
+    doc.page_content = doc.page_content.replace("\n", " ")
+    doc.page_content = doc.page_content.replace("\r", " ")
+    doc.page_content = doc.page_content.replace("\t", " ")
+    doc.page_content = doc.page_content.strip()
+    
 text_splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200)
 splits = text_splitter.split_documents(docs)
 for idx, text in enumerate(splits):
