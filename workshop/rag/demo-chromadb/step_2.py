@@ -32,9 +32,9 @@ for split in splits[:5]:
     # and the text content
     # remove the leading and trailing whitespace
     # and the text content
-    # split.page_content = split.page_content.replace("\n", " ")
-    # split.page_content = split.page_content.replace("\r", " ")
-    # split.page_content = split.page_content.replace("\t", " ")
-    # split.page_content = split.page_content.strip()
+    split.page_content = split.page_content.replace("\n", " ")
+    split.page_content = split.page_content.replace("\r", " ")
+    split.page_content = split.page_content.replace("\t", " ")
+    split.page_content = split.page_content.strip()
     print(split.page_content)
     print("=====================")
